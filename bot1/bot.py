@@ -31,7 +31,7 @@ SUPA_KEY    = os.getenv("SUPABASE_KEY")
 supabase: Client = create_client(SUPA_URL, SUPA_KEY)
 
 # ─── FIXED INVITE LINK ────────────────────────────────────────────────────────
-INVITE_LINK = "https://t.me/addlist/6sPqdvmZIgA3N2Y1"
+INVITE_LINK = "https://t.me/addlist/5OHvLtB4tNE4ZGNl"
 
 # ─── IMAGES ───────────────────────────────────────────────────────────────────
 WELCOME_IMAGE      = "https://graph.org/file/95aa04ea6bacf4ace8816-ec4e9510ee1a94e33c.jpg"
